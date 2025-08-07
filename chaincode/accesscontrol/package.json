@@ -1,0 +1,26 @@
+{
+    "name": "access-control-chaincode",
+    "version": "1.0.0",
+    "description": "Hyperledger Fabric chaincode for tamper-proof access logging",
+    "main": "index.js",
+    "engines": {
+      "node": ">=18"
+    },
+    "scripts": {
+      "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "dependencies": {
+      "fabric-contract-api": "^2.5.0",
+      "fabric-shim": "^2.5.0"
+    },
+    "keywords": [
+      "hyperledger",
+      "fabric",
+      "chaincode",
+      "access-control",
+      "audit",
+      "blockchain"
+    ],
+    "author": "Tamper-Proof Access System",
+    "license": "MIT"
+  }
